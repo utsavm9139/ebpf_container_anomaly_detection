@@ -1,0 +1,18 @@
+{
+  "profile_size": 3,
+  "alerts": [
+    {
+      "ts": 5000000,
+      "tid": 10,
+      "sequence": [
+        0,
+        1,
+        105
+      ],
+      "delivery_us": 20.0
+    }
+  ],
+  "analysis_cpu_ms": 0.028145000000000253,
+  "median_delivery_us": 20.0,
+  "false_alarms_per_hour": null
+}
